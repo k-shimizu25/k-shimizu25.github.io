@@ -122,8 +122,8 @@ body::before {
   font-size: 0.72em;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--gold-light);
-  border: 1px solid rgba(233,217,168,0.35);
+  color: #d7e6ff;
+  border: 1px solid rgba(215,230,255,0.35);
   padding: 8px 18px;
   border-radius: 999px;
   margin-bottom: 34px;
