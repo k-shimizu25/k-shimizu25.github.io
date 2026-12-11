@@ -434,6 +434,7 @@ ol.pub-list li {
   transition: opacity 0.25s, transform 0.25s, max-height 0.25s;
 }
 ol.pub-list li:last-child { border-bottom: none; }
+ol.pub-list li.upcoming { opacity: 0.45; }
 ol.pub-list li::before {
   content: counter(pub);
   position: absolute;
